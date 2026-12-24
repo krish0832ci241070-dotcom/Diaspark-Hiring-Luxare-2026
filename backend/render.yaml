@@ -16,11 +16,13 @@ services:
       - key: FIREBASE_VERIFY_SIGNATURE
         value: "false"
       - key: CORS_ORIGINS
-        value: https://diaspark-hiring.onrender.com
+        value: https://diaspark-hiring-luxare-2026.onrender.com
       - key: JWT_SECRET_KEY
         generateValue: true
       - key: APP_ENV
         value: production
+      - key: DEMO_SEED_PASSWORD
+        value: Diaspark@2026#Admin
 
 databases:
   - name: diaspark-hiring-db
