@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: diaspark-hiring-api
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: diaspark-hiring-db
+          property: connectionString
+      - key: AUTO_SEED_ON_STARTUP
+        value: "true"
+      - key: FIREBASE_PROJECT_ID
+        value: login-2c494
+      - key: FIREBASE_VERIFY_SIGNATURE
+        value: "false"
+      - key: CORS_ORIGINS
+        value: https://diaspark-hiring.onrender.com
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: APP_ENV
+        value: production
+
+databases:
+  - name: diaspark-hiring-db
+    databaseName: diaspark_hiring
+    user: diaspark
+    plan: free

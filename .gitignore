@@ -1,0 +1,44 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+
+# Local databases and database backups
+*.db
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+*.bak
+
+# Python
+**/.venv/
+**/venv/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+.coverage
+coverage.xml
+
+# Node and build output
+**/node_modules/
+**/dist/
+**/build/
+npm-debug.log*
+
+# Uploaded user content and generated files
+backend/app/uploads/
+backend/uploads/
+uploads/
+*.log
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

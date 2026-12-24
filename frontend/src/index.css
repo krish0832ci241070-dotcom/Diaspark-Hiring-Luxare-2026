@@ -1,0 +1,209 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #ffffff;
+    color: #0f172a;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+.login-page {
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+.admin-layout {
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+.dashboard-metric-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (min-width: 640px) {
+  .dashboard-metric-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .dashboard-metric-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1280px) {
+  .dashboard-metric-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+@media (max-height: 720px) {
+  .login-hero {
+    padding: 1.5rem;
+  }
+
+  .login-hero-copy {
+    gap: 1rem;
+  }
+
+  .login-hero-title {
+    font-size: 1.875rem;
+    line-height: 1.15;
+  }
+
+  .login-feature {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+
+  .login-hero-footer {
+    padding-top: 0.75rem;
+  }
+
+  .login-panel {
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+  }
+
+  .login-panel .login-card {
+    padding: 1rem;
+  }
+
+  .login-brand {
+    margin-bottom: 0.75rem;
+  }
+
+  .login-brand-icon {
+    margin-bottom: 0.5rem;
+  }
+
+  .login-brand-icon svg {
+    width: 3rem;
+    height: 3rem;
+  }
+
+  .login-brand > div:last-child > div:first-child {
+    font-size: 1.5rem;
+  }
+
+  .login-brand > div:last-child > div:first-child svg {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+
+  .login-brand > div:last-child > div:last-child {
+    margin-top: 0.5rem;
+    padding: 0.2rem 0.65rem;
+  }
+
+  .login-title {
+    margin-bottom: 0.75rem;
+  }
+
+  .login-error {
+    margin-bottom: 0.5rem;
+    padding: 0.5rem 0.75rem;
+  }
+
+  .login-form {
+    gap: 0.5rem;
+  }
+
+  .login-field-label {
+    margin-bottom: 0.25rem;
+  }
+
+  .login-form input {
+    padding-top: 0.45rem;
+    padding-bottom: 0.45rem;
+  }
+
+  .login-submit {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+
+  .login-divider {
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .login-google {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+
+  .login-demo {
+    margin-top: 0.75rem;
+    padding: 0.5rem;
+  }
+
+  .login-demo-title {
+    margin-bottom: 0.375rem;
+  }
+
+  .login-demo-grid {
+    gap: 0.25rem;
+  }
+
+  .login-demo-button {
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+  }
+}
+
+/* Prevent accidental text selection during secure examinations */
+.exam-no-select {
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+}
+
+.exam-watermark {
+  position: fixed;
+  z-index: 40;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.exam-watermark span {
+  color: rgba(5, 79, 48, 0.09);
+  font-size: clamp(1.25rem, 4vw, 3rem);
+  font-weight: 800;
+  white-space: nowrap;
+  transform: rotate(-24deg);
+  user-select: none;
+}
+
+@media print {
+  .exam-no-select,
+  .exam-no-select * {
+    visibility: hidden !important;
+  }
+}
+
+/* Custom subtle green scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+::-webkit-scrollbar-thumb {
+  background: #bbf7d4;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #15803d;
+}
